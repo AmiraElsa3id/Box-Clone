@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clickable Div Cloner</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .box-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            border: 2px solid black;
+            transition: none; 
+        }
+
+        .box.clickable {
+            cursor: pointer;
+        }
+
+        .box.disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .box.box1 {
+            background: red;
+        }
+
+        .box.box2 {
+            background: green;
+        }
+
+        .box.box3 {
+            background: blue;
+        }
+
+      
+    </style>
+</head>
+<body>
+     
+        <div class="box-container" id="boxContainer">
+            <div class="box box1 clickable" data-type="box1"></div>
+            <div class="box box2 clickable" data-type="box2"></div>
+            <div class="box box3 clickable" data-type="box3"></div>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
